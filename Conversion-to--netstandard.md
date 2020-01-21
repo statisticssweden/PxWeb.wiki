@@ -24,3 +24,5 @@ System.Configuration.ConfigurationSection
 
 System.Configuration.SettingsBase
 Synchronized(System.Configuration.SettingsBase)
+
+#My.Resource.XXX Solution see https://sedders123.me/2017/08/30/read-an-embedded-resource-dotnet-standard-20/ 
