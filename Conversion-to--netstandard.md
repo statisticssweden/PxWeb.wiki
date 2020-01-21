@@ -1,3 +1,26 @@
 #Fixes for errors when converting to dotnet standard
 
 * BC30002 Type 'log4net.ILog' is not defined.	Solution add refrence to nuget packages for log4net
+
+* The following error are fixed by adding a reference to the nuget package System.Configuration.ConfigurationManager
+System.Configuration.ApplicationSettingsBase
+#ctor
+
+System.Configuration.ConfigurationElement
+get_Item(System.String)
+set_Item(System.String,System.Object)
+
+System.Configuration.ConfigurationManager
+get_AppSettings
+GetSection(System.String)
+OpenMachineConfiguration
+RefreshSection(System.String)
+
+System.Configuration.ConfigurationPropertyAttribute
+#ctor(System.String)
+
+System.Configuration.ConfigurationSection
+#ctor
+
+System.Configuration.SettingsBase
+Synchronized(System.Configuration.SettingsBase)
