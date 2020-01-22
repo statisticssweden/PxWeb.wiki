@@ -28,4 +28,10 @@ Synchronized(System.Configuration.SettingsBase)
 #My.Resource.XXX Solution see https://sedders123.me/2017/08/30/read-an-embedded-resource-dotnet-standard-20/ 
 
 #BC30451 'IIf' is not declared. It may be inaccessible due to its protection level. 
-Solution: "if condition" only contains one part change IIf to If	
+Solution: "if condition" only contains one part change IIf to If
+
+#BC30451 'IsNothing' is not declared. It may be inaccessible due to its protection level. 
+Solution: "If IsNothing(myThing) Then". Use instead: "If myThing Is Nothing then" 
+ 
+
+	
