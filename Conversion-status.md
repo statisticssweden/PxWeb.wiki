@@ -3,7 +3,7 @@ Status can be: **Working**, **Converted**, **Tested** or **Done**.
 | DLL                             | Organisation | Responsible        | Status     | Comments                 |
 | ------------------------------- | ------------ | ------------------ | ---------- | ------------------------ |
 |PCAxis.Core.dll | SCB  | | | |
-|PCAxis.Common.dll | SCB  | | | |
+|PCAxis.Common.dll | SCB  |Klinton | | |
 PxMenu.dll | SCB | | | |
 PCAxis.PX.Core.dll | SCB | | | |
 PCAxis.PxExtend.dll | SCB | | | |
