@@ -20,7 +20,7 @@
 - Set Tags to "PX"
 - Set Assembly version to 1.0.0.0.
 13. In properties for the project under "Signing" check "Sign the assembly" and choose file in "Choose strong name key file"
-14. Add the following row to the <PropertyGroup> section of the project-file.
+14. Add the following row to the PropertyGroup section of the project-file.
 `<TargetFrameworks>netstandard2.0;net461</TargetFrameworks>
 <AllowedOutputExtensionsInPackageBuildOutputFolder>$(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb</AllowedOutputExtensionsInPackageBuildOutputFolder>`
 15. Create a nuget package and deploy it. Build in release and the .nupkg-file is created in the bin catalogue for release.
