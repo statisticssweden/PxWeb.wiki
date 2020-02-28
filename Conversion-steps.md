@@ -4,7 +4,7 @@
 4. Make sure that there is no extra folders for the project files and the solution files.
 5. Under properties for the project set the target frame work to .NET Standard 2.0 or lower if possible.
 6. If it is a Visual Basic project make sure to blank out the Root namespace under the project properties.
-7. Copy the files from the PxWeb repository into your new project. Except bin, obj, My Project or project-file.
+7. Copy the files from the PxWeb repository into your new project. Except bin, obj, My Project (VB)/Properties (C#) or project-file.
 8. Get references to the new nugets and Log4Net (latest version).
 9. Make an initial commit with all the added files.
 10. Correct any errors without breaking the comparability and document this changes in the wiki page [Conversion to netstandard fixes](Conversion-to--netstandard-fixes.md) and commit your fixes one at a time.
