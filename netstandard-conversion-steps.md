@@ -9,10 +9,11 @@
 9. Make an initial commit with all the added files.
 10. Correct any errors without breaking the comparability and document this changes in the wiki page [Conversion to netstandard fixes](Conversion-to--netstandard-fixes.md) and commit your fixes one at a time.
 11. In the netstandard branch of PxWeb replace the references to the old assemblies with the reference to your newly created and try to run it and see if it works. (Not mandatory)
-12. In properties for the project under "Package" set the assembly to 1.0.0.0, add description and set the license to "License file for Apache version 2.0".
+12. In properties for the project under "Package" check "Generate nuget package on build", set package version to 1.0.0-beta, add description and set the license to "License file for Apache version 2.0", set the assembly to 1.0.0.0.
 13. In properties for the project under "Signing" check the Assembly and choose file in "Choose strong name key file"
 14. Add the following row the the project-file.
 `<TargetFrameworks>netstandard2.0;net461</TargetFrameworks>
 <AllowedOutputExtensionsInPackageBuildOutputFolder>$(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb</AllowedOutputExtensionsInPackageBuildOutputFolder>`
-15. Create a nuget package and deploy it
-16. in the netstandard branch of PxWeb replace the references to the assembly so that it refrence the newly created nuget package.
+15. Create a nuget package and deploy it. Build in release and the .nupkg-file is created in the bin catalogue for release.
+16. Go to nuget.org, login and upload the .nupkg-file, set PC-Axis as the owner.
+17. In the netstandard branch of PxWeb replace the references to the assembly so that it refrence the newly created nuget package.
