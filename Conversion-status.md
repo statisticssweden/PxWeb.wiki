@@ -2,10 +2,10 @@ Status can be: **Working**, **Converted**, **Tested** or **Done**.
 
 | DLL                             | Organisation | Responsible        | Status     | Comments                 |
 | ------------------------------- | ------------ | ------------------ | ---------- | ------------------------ |
-|PCAxis.Core.dll | SCB  | | | |
-|PCAxis.Common.dll | SCB  |Klinton | | |
+|PCAxis.Core.dll | SCB  |Bragdén|Converted| |
+|PCAxis.Common.dll | SCB  |Klinton|Converted| |
 PxMenu.dll | SCB | | | |
-PCAxis.PX.Core.dll | SCB | | | |
+PCAxis.PX.Core.dll | SCB | Klinton|Working| |
 PCAxis.PxExtend.dll | SCB | | | |
 PCAxis.Query.dll | SCB | | | |
 PXWeb.SavedQuery.MsSql.dll | SCB | | | |
