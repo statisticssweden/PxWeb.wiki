@@ -1,0 +1,29 @@
+Status can be: **Working**, **Converted**, **Tested** or **Done**.
+
+| DLL                             | Organisation | Responsible        | Status     | Comments                 |
+| ------------------------------- | ------------ | ------------------ | ---------- | ------------------------ |
+|PCAxis.Core.dll | SCB  | | | |
+|PCAxis.Common.dll | SCB  | | | |
+PxMenu.dll | SCB | | | |
+PCAxis.PX.Core.dll | SCB | | | |
+PCAxis.PxExtend.dll | SCB | | | |
+PCAxis.Query.dll | SCB | | | |
+PXWeb.SavedQuery.MsSql.dll | SCB | | | |
+PXWeb.SavedQuery.Oracle.dll | SCB | | | |
+MsSqlDatamodelMenu.dll | SCB | | | |
+OleDbDatamodelMenu.dll | SCB | | | |
+OracleDatamodelMenu.dll | SCB | | | |
+ConfigDatamodelMenu.dll | SCB | | | |
+JsonStat2Serializer.dll | SSB | | | |
+PX.Serializers.Json.dll | SCB | | | |
+PCAxis.Html5Table.dll | SCB | | | |
+PCAxis.Sdmx.dll | SCB | | | |
+PCAxis.Serializers.JsonStat.dll | SSB | | | |
+PCAxis.Excel.dll | SCB | | | |
+PCAxis.Encryption.dll | SCB | | | |
+PCAxis.Metadata.dll | SCB | | | |
+PCAxis.Sql.dll | SSB | | | |
+PCAxis.Sql.Exceptions.dll | SSB | | | |
+PCAxis.Sql.DbConfig.dll | SSB | | | |
+PCAxis.Search.dll | SCB | | | |
+PX.Database.dll | SCB | | | |
