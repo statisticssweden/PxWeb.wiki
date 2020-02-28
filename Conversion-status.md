@@ -1,11 +1,11 @@
-Status can be: **Working**, **Converted**, **Tested** or **Done**.
+Status can be: **In Progress**, **Converted**, **Tested** or **Done**.
 
 | DLL                             | Organisation | Responsible        | Status     | Comments                 |
 | ------------------------------- | ------------ | ------------------ | ---------- | ------------------------ |
 |PCAxis.Core.dll | SCB  |Bragdén|Converted| |
 |PCAxis.Common.dll | SCB  |Klinton|Converted| |
-PxMenu.dll | SCB | | | |
-PCAxis.PX.Core.dll | SCB | Klinton|Working| |
+PxMenu.dll | SCB |Nordberg|Converted | |
+PCAxis.PX.Core.dll | SCB | Klinton|In Progress| |
 PCAxis.PxExtend.dll | SCB | | | |
 PCAxis.Query.dll | SCB | | | |
 PXWeb.SavedQuery.MsSql.dll | SCB | | | |
