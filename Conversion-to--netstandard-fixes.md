@@ -1,6 +1,6 @@
 #Fixes for errors when converting to dotnet standard
 
-* BC30002 Type 'log4net.ILog' is not defined.	Solution add refrence to nuget packages for log4net
+* BC30002 Type 'log4net.ILog' is not defined.	Solution add reference to nuget packages for log4net
 
 * The following error are fixed by adding a reference to the nuget package System.Configuration.ConfigurationManager
 System.Configuration.ApplicationSettingsBase
@@ -32,6 +32,8 @@ Solution: "if condition" only contains one part change IIf to If
 
 #BC30451 'IsNothing' is not declared. It may be inaccessible due to its protection level. 
 Solution: "If IsNothing(myThing) Then". Use instead: "If myThing Is Nothing then" 
+
+BC30002 Type 'ude' is not defined. Solution, add reference to nuget packages for Ude.NetStandard
  
 
 	
