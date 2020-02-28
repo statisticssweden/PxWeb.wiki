@@ -9,7 +9,16 @@
 9. Make an initial commit with all the added files.
 10. Correct any errors without breaking the comparability and document this changes in the wiki page [Conversion to netstandard fixes](Conversion-to--netstandard-fixes.md) and commit your fixes one at a time.
 11. In the netstandard branch of PxWeb replace the references to the old assemblies with the reference to your newly created and try to run it and see if it works. (Not mandatory)
-12. In properties for the project under "Package" check "Generate nuget package on build", set package version to 1.0.0-beta, add description and set the license to "License file for Apache version 2.0", set the assembly to 1.0.0.0.
+12. In properties for the project under "Package":
+- Check "Generate nuget package on build"
+- Set Package version to 1.0.0-beta
+- Add Description 
+- Set Licensing file by browsing to the LICENCE file ("License file for Apache version 2.0")
+- Set Project URL to the URL of the project site in Github (e.g. https://github.com/statisticssweden/PCAxis.Menu) 
+- Set Repository URL to same as Project URL followed by ".git" (e.g. https://github.com/statisticssweden/PCAxis.Menu.git) 
+- Set Repository type to "git"
+- Set Tags to "PX"
+- Set Assembly version to 1.0.0.0.
 13. In properties for the project under "Signing" check the Assembly and choose file in "Choose strong name key file"
 14. Add the following row the the project-file.
 `<TargetFrameworks>netstandard2.0;net461</TargetFrameworks>
