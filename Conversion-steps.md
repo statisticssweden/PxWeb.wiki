@@ -19,7 +19,7 @@
 - Set Repository type to "git"
 - Set Tags to "PX"
 - Set Assembly version to 1.0.0.0.
-13. In properties for the project under "Signing" check the Assembly and choose file in "Choose strong name key file"
+13. In properties for the project under "Signing" check "Sign the assembly" and choose file in "Choose strong name key file"
 14. Add the following row the the project-file.
 `<TargetFrameworks>netstandard2.0;net461</TargetFrameworks>
 <AllowedOutputExtensionsInPackageBuildOutputFolder>$(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb</AllowedOutputExtensionsInPackageBuildOutputFolder>`
