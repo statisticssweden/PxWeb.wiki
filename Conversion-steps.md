@@ -27,3 +27,4 @@
 16. Go to nuget.org, login and upload the .nupkg-file, set PC-Axis as the owner.
 17. In the netstandard branch of PxWeb replace the references to the assembly so that it refrence the newly created nuget package.
 18. Add a MSTest Test Project (.NET Core) to the solution. Give the project the same name as the repository project followed by .UnitTest (For example PCAxis.Core.UnitTest)
+19. Add a simple unit test
