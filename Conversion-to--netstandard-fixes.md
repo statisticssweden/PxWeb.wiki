@@ -33,7 +33,10 @@ Solution: "if condition" only contains one part change IIf to If
 #BC30451 'IsNothing' is not declared. It may be inaccessible due to its protection level. 
 Solution: "If IsNothing(myThing) Then". Use instead: "If myThing Is Nothing then" 
 
-BC30002 Type 'ude' is not defined. Solution, add reference to nuget packages for Ude.NetStandard
+#BC30002 Type 'ude' is not defined. Solution, add reference to nuget packages for Ude.NetStandard
+
+#CS1061 DataRow' does not contain a definition for 'Field' and no accessible extension method 'Field' accepting a first argument of type 'DataRow' could be found (are you missing a using directive or an assembly reference?). Solution, add reference to nuget package for System.Data.DataSetExtensions
+
  
 
 	
