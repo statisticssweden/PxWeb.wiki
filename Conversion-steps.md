@@ -19,12 +19,10 @@
 - Set Repository type to "git"
 - Set Tags to "PX"
 - Set Assembly version to 1.0.0.0.
-13. In properties for the project under "Signing" check "Sign the assembly" and choose file in "Choose strong name key file"
-14. Add the following row to the PropertyGroup section of the project-file.
-`<TargetFrameworks>netstandard2.0;net461</TargetFrameworks>
-<AllowedOutputExtensionsInPackageBuildOutputFolder>$(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb</AllowedOutputExtensionsInPackageBuildOutputFolder>`
-15. Create a nuget package and deploy it. Build in release and the .nupkg-file is created in the bin catalogue for release.
-16. Go to nuget.org, login and upload the .nupkg-file, set PC-Axis as the owner.
-17. In the netstandard branch of PxWeb replace the references to the assembly so that it refrence the newly created nuget package.
-18. Add a MSTest Test Project (.NET Core) to the solution. Give the project the same name as the repository project followed by .UnitTest (For example PCAxis.Core.UnitTest). Select the same programming language as the project it shall test.
-19. Add a simple unit test
+13. Add the following row to the PropertyGroup section of the project-file.
+`<AllowedOutputExtensionsInPackageBuildOutputFolder>$(AllowedOutputExtensionsInPackageBuildOutputFolder);.pdb</AllowedOutputExtensionsInPackageBuildOutputFolder>`
+14. Create a nuget package and deploy it. Build in release and the .nupkg-file is created in the bin catalogue for release.
+15. Go to nuget.org, login and upload the .nupkg-file, set PC-Axis as the owner.
+16. In the netstandard branch of PxWeb replace the references to the assembly so that it refrence the newly created nuget package.
+17. Add a MSTest Test Project (.NET Core) to the solution. Give the project the same name as the repository project followed by .UnitTest (For example PCAxis.Core.UnitTest). Select the same programming language as the project it shall test.
+18. Add a simple unit test
