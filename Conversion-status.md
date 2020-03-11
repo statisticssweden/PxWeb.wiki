@@ -5,9 +5,9 @@ Status can be: **In Progress**, **Converted**, **Tested** or **Done**.
 |PCAxis.Core.dll | SCB  |Bragdén|Converted| |
 |PCAxis.Common.dll | SCB  |Klinton|Converted| |
 PxMenu.dll | SCB |Nordberg|Converted | |
-PCAxis.PX.Core.dll | SCB | Klinton|In Progress| |
-PCAxis.PxExtend.dll | SCB | | | |
-PCAxis.Query.dll | SCB | | | |
+PCAxis.PX.Core.dll | SCB |Klinton|Converted| |
+PCAxis.PxExtend.dll | SCB |Klinton| Converted| |
+PCAxis.Query.dll | SCB |Klinton|In progress | |
 PXWeb.SavedQuery.MsSql.dll | SCB | | | |
 PXWeb.SavedQuery.Oracle.dll | SCB | | | |
 MsSqlDatamodelMenu.dll | SCB | | | |
