@@ -1,6 +1,6 @@
 1. Create a new repository if needed. Initiate it with a .gitignore file for VisualStudio and a License file for Apache version 2.0. If not goto step 7
 2. Manage access rights to the new respository (Settings).
-3. Update conversion status: https://github.com/statisticssweden/PxWeb/wiki/Conversion-steps 
+3. Update conversion status: https://github.com/statisticssweden/PxWeb/wiki/Conversion-status 
 3. Clone the repository to your local machine git the command `git clone <url-to-repository>`
 4. Create a new .NET Standard Class Library project in the right programming language and place it the folder of your cloned repository. 
 5. Make sure that there is no extra folders for the project files and the solution files.
