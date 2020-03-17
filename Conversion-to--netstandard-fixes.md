@@ -39,7 +39,7 @@ Solution: "If IsNothing(myThing) Then". Use instead: "If myThing Is Nothing
 
 #CS1061	'DataRow' does not contain a definition for 'Field' and no accessible extension method 'Field' accepting a first argument of type 'DataRow' could be found (are you missing a using directive or an assembly reference? Solution, add reference to nuget package for Microsoft.Data.SqlClient
 
-
+#CS0246	The type or namespace name 'JsonPropertyAttribute' could not be found (are you missing a using directive or an assembly reference? Solution, Add Newtonsoft.Jason from nuget
  
 
 	
