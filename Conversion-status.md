@@ -7,9 +7,9 @@ Status can be: **In Progress**, **Converted**, **Tested** or **Done**.
 PxMenu.dll | SCB |Nordberg|Converted | |
 PCAxis.PX.Core.dll | SCB |Klinton|Converted| |
 PCAxis.PxExtend.dll | SCB |Klinton| Converted| |
-PCAxis.Query.dll | SCB |Klinton|In progress| |
-PXWeb.SavedQuery.MsSql.dll | SCB |Klinton|In progress| |
-PXWeb.SavedQuery.Oracle.dll | SCB | | | |
+PCAxis.Query.dll | SCB |Klinton|Converted| |
+PXWeb.SavedQuery.MsSql.dll | SCB |Klinton|Converted| |
+PXWeb.SavedQuery.Oracle.dll | SCB |Klinton|In progress | |
 MsSqlDatamodelMenu.dll | SCB |Klinton|In progress| |
 OleDbDatamodelMenu.dll | SCB | | | |
 OracleDatamodelMenu.dll | SCB | | | |
