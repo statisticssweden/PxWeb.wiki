@@ -11,7 +11,7 @@ PCAxis.Query.dll | SCB |Klinton|Converted| |
 PXWeb.SavedQuery.MsSql.dll | SCB |Klinton|Converted| |
 PXWeb.SavedQuery.Oracle.dll | SCB |Klinton|In progress | |
 MsSqlDatamodelMenu.dll | SCB |Klinton|In progress| |
-OleDbDatamodelMenu.dll | SCB | | | |
+OleDbDatamodelMenu.dll | SCB | Klinton|In progress| |
 OracleDatamodelMenu.dll | SCB | | | |
 ConfigDatamodelMenu.dll | SCB | | | |
 JsonStat2Serializer.dll | SSB | | | |
