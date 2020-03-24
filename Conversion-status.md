@@ -1,4 +1,4 @@
-Status can be: **In Progress**, **Converted**, **Tested** or **Done**.
+Status can be: **In Progress**, **Converted**, **Tested**, **Done** or **Removed**.
 
 | DLL                             | Organisation | Responsible        | Status     | Comments                 |
 | ------------------------------- | ------------ | ------------------ | ---------- | ------------------------ |
@@ -13,17 +13,17 @@ PXWeb.SavedQuery.Oracle.dll | SCB |Klinton|In progress |No refrences in NetStand
 MsSqlDatamodelMenu.dll | SCB |Klinton|In progress| |
 OleDbDatamodelMenu.dll | SCB | Klinton|Removed| |
 OracleDatamodelMenu.dll | SCB |Klinton|In progress | |
-ConfigDatamodelMenu.dll | SCB | | | |
-JsonStat2Serializer.dll | SSB | | | |
 PX.Serializers.Json.dll | SCB |Mossbäck|In progress| |
 PCAxis.Html5Table.dll | SCB | | | |
 PCAxis.Sdmx.dll | SCB | | | |
+JsonStat2Serializer.dll | SSB | | | |
 PCAxis.Serializers.JsonStat.dll | SSB | | | |
 PCAxis.Excel.dll | SCB | | | |
 PCAxis.Encryption.dll | SCB | | | |
 PCAxis.Metadata.dll | SCB | | | |
-PCAxis.Sql.dll | SSB | | | |
 PCAxis.Sql.Exceptions.dll | SSB | | | |
 PCAxis.Sql.DbConfig.dll | SSB | | | |
+ConfigDatamodelMenu.dll | SCB | | | |
+PCAxis.Sql.dll | SSB | | | |
 PCAxis.Search.dll | SCB | | | |
 PX.Database.dll | SCB | | | |
