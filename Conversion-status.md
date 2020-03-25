@@ -13,9 +13,9 @@ PXWeb.SavedQuery.Oracle.dll | SCB |Klinton|Converted|No refrences in NetStandard
 MsSqlDatamodelMenu.dll | SCB |Klinton|Converted| |
 OleDbDatamodelMenu.dll | SCB | Klinton|Should not be converted| |
 OracleDatamodelMenu.dll | SCB |Klinton|Converted| |
-PX.Serializers.Json.dll | SCB |Mossbäck|In progress| |
+PX.Serializers.Json.dll | SCB |Mossbäck|Converted| |
 PCAxis.Html5Table.dll | SCB |Klinton|In progress| |
-PCAxis.Sdmx.dll | SCB | | | |
+PCAxis.Sdmx.dll | SCB |Mossbäck|In progress| |
 JsonStat2Serializer.dll | SSB | | | |
 PCAxis.Serializers.JsonStat.dll | SSB | | | |
 PCAxis.Excel.dll | SCB | | | |
