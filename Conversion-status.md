@@ -11,7 +11,7 @@ PCAxis.Query.dll | SCB |Klinton|Converted| |
 PXWeb.SavedQuery.MsSql.dll | SCB |Klinton|Converted|No refrences in NetStandard|
 PXWeb.SavedQuery.Oracle.dll | SCB |Klinton|Converted|No refrences in NetStandard|
 MsSqlDatamodelMenu.dll | SCB |Klinton|Converted| |
-OleDbDatamodelMenu.dll | SCB | Klinton|Removed| |
+OleDbDatamodelMenu.dll | SCB | Klinton|Should not be converted| |
 OracleDatamodelMenu.dll | SCB |Klinton|Converted| |
 PX.Serializers.Json.dll | SCB |Mossbäck|In progress| |
 PCAxis.Html5Table.dll | SCB |Klinton|In progress| |
