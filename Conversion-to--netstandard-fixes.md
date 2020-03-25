@@ -42,6 +42,8 @@ Solution: "If IsNothing(myThing) Then". Use instead: "If myThing Is Nothing
 #CS0246	The type or namespace name 'JsonPropertyAttribute' could not be found (are you missing a using directive or an assembly reference? Solution, Add Newtonsoft.Jason from nuget
  
 #CS1503	Argument 1: cannot convert from 'string' to 'System.Type' Solution, changed: 
+
 private log4net.ILog log = log4net.LogManager.GetLogger("PCAxis.Menu.Implementations.OracleDatamodelMenu"); to
+
 private log4net.ILog log = log4net.LogManager.GetLogger("PCAxis.Menu.OracleDatamodelMenu", "OracleDatamodelMenu");	
 	
