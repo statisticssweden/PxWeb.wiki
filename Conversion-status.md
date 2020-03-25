@@ -9,12 +9,12 @@ PCAxis.PX.Core.dll | SCB |Klinton|Converted| |
 PCAxis.PxExtend.dll | SCB |Klinton| Converted| |
 PCAxis.Query.dll | SCB |Klinton|Converted| |
 PXWeb.SavedQuery.MsSql.dll | SCB |Klinton|Converted|No refrences in NetStandard|
-PXWeb.SavedQuery.Oracle.dll | SCB |Klinton|In progress |No refrences in NetStandard|
-MsSqlDatamodelMenu.dll | SCB |Klinton|In progress| |
+PXWeb.SavedQuery.Oracle.dll | SCB |Klinton|Converted|No refrences in NetStandard|
+MsSqlDatamodelMenu.dll | SCB |Klinton|Converted| |
 OleDbDatamodelMenu.dll | SCB | Klinton|Removed| |
-OracleDatamodelMenu.dll | SCB |Klinton|In progress | |
+OracleDatamodelMenu.dll | SCB |Klinton|Converted| |
 PX.Serializers.Json.dll | SCB |Mossbäck|In progress| |
-PCAxis.Html5Table.dll | SCB | | | |
+PCAxis.Html5Table.dll | SCB |Klinton|In progress| |
 PCAxis.Sdmx.dll | SCB | | | |
 JsonStat2Serializer.dll | SSB | | | |
 PCAxis.Serializers.JsonStat.dll | SSB | | | |
