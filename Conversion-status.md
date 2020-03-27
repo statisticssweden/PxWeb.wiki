@@ -18,7 +18,7 @@ PCAxis.Html5Table.dll | SCB |Klinton|In progress| |
 PCAxis.Sdmx.dll | SCB |Mossbäck|In progress| |
 JsonStat2Serializer.dll | SSB | | | |
 PCAxis.Serializers.JsonStat.dll | SSB | | | |
-PCAxis.Excel.dll | SCB | | | |
+PCAxis.Excel.dll | SCB |Klinton|In progress| |
 PCAxis.Encryption.dll | SCB | | | |
 PCAxis.Metadata.dll | SCB | | | |
 PCAxis.Sql.Exceptions.dll | SSB | | | |
