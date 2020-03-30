@@ -23,7 +23,7 @@ PCAxis.Encryption.dll | SCB | | | |
 PCAxis.Metadata.dll | SCB | | | |
 PCAxis.Sql.Exceptions.dll | SSB | | | |
 PCAxis.Sql.DbConfig.dll | SSB | | | |
-ConfigDatamodelMenu.dll | SCB | | | |
+ConfigDatamodelMenu.dll | SCB |Klinton|In progress| |
 PCAxis.Sql.dll | SSB | | | |
 PCAxis.Search.dll | SCB | | | |
 PX.Database.dll | SCB | | | |
