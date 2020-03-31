@@ -14,16 +14,16 @@ MsSqlDatamodelMenu.dll | SCB |Klinton|Converted| |
 OleDbDatamodelMenu.dll | SCB | Klinton|Should not be converted| |
 OracleDatamodelMenu.dll | SCB |Klinton|Converted| |
 PX.Serializers.Json.dll | SCB |Mossbäck|Converted| |
-PCAxis.Html5Table.dll | SCB |Klinton|In progress| |
+PCAxis.Html5Table.dll | SCB |Klinton|Converted| |
 PCAxis.Sdmx.dll | SCB |Mossbäck|In progress| |
 JsonStat2Serializer.dll | SSB | | | |
 PCAxis.Serializers.JsonStat.dll | SSB | | | |
-PCAxis.Excel.dll | SCB |Klinton|In progress| |
-PCAxis.Encryption.dll | SCB | | | |
+PCAxis.Excel.dll | SCB |Klinton|Converted| |
+PCAxis.Encryption.dll | SCB |Klinton|In progress| |
 PCAxis.Metadata.dll | SCB | | | |
 PCAxis.Sql.Exceptions.dll | SSB | | | |
 PCAxis.Sql.DbConfig.dll | SSB | | | |
-ConfigDatamodelMenu.dll | SCB |Klinton|In progress| |
+ConfigDatamodelMenu.dll | SCB ||| |
 PCAxis.Sql.dll | SSB | | | |
 PCAxis.Search.dll | SCB | | | |
 PX.Database.dll | SCB | | | |
