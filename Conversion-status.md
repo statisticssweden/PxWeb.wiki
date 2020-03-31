@@ -20,7 +20,7 @@ JsonStat2Serializer.dll | SSB | | | |
 PCAxis.Serializers.JsonStat.dll | SSB | | | |
 PCAxis.Excel.dll | SCB |Klinton|Converted| |
 PCAxis.Encryption.dll | SCB |Klinton|In progress| |
-PCAxis.Metadata.dll | SCB | | | |
+PCAxis.Metadata.dll | SCB |Klinton|In progress| |
 PCAxis.Sql.Exceptions.dll | SSB | | | |
 PCAxis.Sql.DbConfig.dll | SSB | | | |
 ConfigDatamodelMenu.dll | SCB ||| |
