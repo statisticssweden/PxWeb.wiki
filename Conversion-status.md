@@ -8,8 +8,8 @@ PxMenu.dll | SCB |Nordberg|Converted | |
 PCAxis.PX.Core.dll | SCB |Klinton|Converted| |
 PCAxis.PxExtend.dll | SCB |Klinton| Converted| |
 PCAxis.Query.dll | SCB |Klinton|Converted| |
-PXWeb.SavedQuery.MsSql.dll | SCB |Klinton|Converted|No refrences in NetStandard|
-PXWeb.SavedQuery.Oracle.dll | SCB |Klinton|Converted|No refrences in NetStandard|
+PXWeb.SavedQuery.MsSql.dll | SCB |Klinton|Converted|There were no references in NetStandard so I added the nuget package to the PXWeb project|
+PXWeb.SavedQuery.Oracle.dll | SCB |Klinton|Converted|There were no references in NetStandard so I added the nuget package to the PXWeb project|
 MsSqlDatamodelMenu.dll | SCB |Klinton|Converted| |
 OleDbDatamodelMenu.dll | SCB | Klinton|Should not be converted| |
 OracleDatamodelMenu.dll | SCB |Klinton|Converted| |
