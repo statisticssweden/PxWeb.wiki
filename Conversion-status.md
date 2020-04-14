@@ -15,12 +15,12 @@ OleDbDatamodelMenu.dll | SCB | Klinton|Should not be converted| |
 OracleDatamodelMenu.dll | SCB |Klinton|Converted| |
 PX.Serializers.Json.dll | SCB |Mossbäck|Converted| |
 PCAxis.Html5Table.dll | SCB |Klinton|Converted| |
-PCAxis.Sdmx.dll | SCB |Mossbäck|In progress| |
+PCAxis.Sdmx.dll | SCB |Mossbäck|Converted| |
 JsonStat2Serializer.dll | SSB | | | |
 PCAxis.Serializers.JsonStat.dll | SSB | | | |
 PCAxis.Excel.dll | SCB |Klinton|Converted| |
-PCAxis.Encryption.dll | SCB |Klinton|In progress| |
-PCAxis.Metadata.dll | SCB |Klinton|In progress| |
+PCAxis.Encryption.dll | SCB |Klinton|Converted| |
+PCAxis.Metadata.dll | SCB |Klinton|Converted| |
 PCAxis.Sql.Exceptions.dll | SSB | | | |
 PCAxis.Sql.DbConfig.dll | SSB | | | |
 ConfigDatamodelMenu.dll | SCB ||| |
