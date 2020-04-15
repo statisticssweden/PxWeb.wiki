@@ -16,7 +16,7 @@ OracleDatamodelMenu.dll | SCB |Klinton|Converted| |
 PX.Serializers.Json.dll | SCB |Mossbäck|Converted| |
 PCAxis.Html5Table.dll | SCB |Klinton|Converted| |
 PCAxis.Sdmx.dll | SCB |Mossbäck|Converted| |
-JsonStat2Serializer.dll | SSB | | | |
+JsonStat2Serializer.dll | SSB | TeamDos | | |
 PCAxis.Serializers.JsonStat.dll | SSB | | | |
 PCAxis.Excel.dll | SCB |Klinton|Converted| |
 PCAxis.Encryption.dll | SCB |Klinton|Converted| |
