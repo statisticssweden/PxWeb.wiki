@@ -17,7 +17,7 @@ PX.Serializers.Json.dll | SCB |Mossbäck|Converted| |
 PCAxis.Html5Table.dll | SCB |Klinton|Converted| |
 PCAxis.Sdmx.dll | SCB |Mossbäck|Converted| |
 JsonStat2Serializer.dll | SSB | TeamDos |Converted| |
-PCAxis.Serializers.JsonStat.dll | SSB | TeamDos | | |
+PCAxis.Serializers.JsonStat.dll | SSB | TeamDos |Converted| |
 PCAxis.Excel.dll | SCB |Klinton|Converted| |
 PCAxis.Encryption.dll | SCB |Klinton|Converted| |
 PCAxis.Metadata.dll | SCB |Klinton|Converted| |
