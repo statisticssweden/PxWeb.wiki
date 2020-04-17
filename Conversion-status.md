@@ -24,6 +24,6 @@ PCAxis.Metadata.dll | SCB |Klinton|Converted| |
 PCAxis.Sql.Exceptions.dll | SSB | | | |
 PCAxis.Sql.DbConfig.dll | SSB | | | |
 ConfigDatamodelMenu.dll | SCB ||| |
-PCAxis.Sql.dll | SSB | | | |
+PCAxis.Sql.dll | SSB | TeamDos | | |
 PCAxis.Search.dll | SCB | | | |
 ~~PX.Database.dll~~ | SCB | |Removed | |
