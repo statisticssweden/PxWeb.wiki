@@ -52,4 +52,8 @@ https://www.nuget.org/packages/ClosedXML/0.94.2/  ------ replaces ClosedXml.dll
 #CS0103 The name 'XLCellValues' does not exist in the current context. Solution; replaced XLCellValues with XLDataType https://github.com/ClosedXML/ClosedXML/pull/565	
 
 #CS1674	'I XLWorksheet': type used in a using statement must be implicitly convertible to 'System.IDisposable' or implement a suitable 'Dispose' method. Solution;  Remove using
+
+
+Microsoft.VisualStudio.TestTools.UnitTesting does not include PrivateType  "for" Core. Commented out those tests.  ;
+
 	
