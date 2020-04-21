@@ -47,6 +47,9 @@ private log4net.ILog log = log4net.LogManager.GetLogger("PCAxis.Menu.Implementat
 
 private log4net.ILog log = log4net.LogManager.GetLogger("PCAxis.Menu.OracleDatamodelMenu", "OracleDatamodelMenu");
 
+Jeg ser denne:	$exception	{"Repository [PCAxis.Menu.OracleDatamodelMenu] is NOT defined."}  og4net.Core.LogException
+Når vi kjører menyen.
+
 https://www.nuget.org/packages/ClosedXML/0.94.2/  ------ replaces ClosedXml.dll
 
 #CS0103 The name 'XLCellValues' does not exist in the current context. Solution; replaced XLCellValues with XLDataType https://github.com/ClosedXML/ClosedXML/pull/565	
