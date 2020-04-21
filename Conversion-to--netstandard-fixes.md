@@ -47,8 +47,8 @@ private log4net.ILog log = log4net.LogManager.GetLogger("PCAxis.Menu.Implementat
 
 private log4net.ILog log = log4net.LogManager.GetLogger("PCAxis.Menu.OracleDatamodelMenu", "OracleDatamodelMenu");
 
-Jeg ser denne:	$exception	{"Repository [PCAxis.Menu.OracleDatamodelMenu] is NOT defined."}  og4net.Core.LogException
-Når vi kjører menyen.
+I'm getting this:	$exception	{"Repository [PCAxis.Menu.OracleDatamodelMenu] is NOT defined."}  og4net.Core.LogException
+, we'll look into it. 
 
 https://www.nuget.org/packages/ClosedXML/0.94.2/  ------ replaces ClosedXml.dll
 
