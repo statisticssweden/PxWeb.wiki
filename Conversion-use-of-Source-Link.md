@@ -1,6 +1,6 @@
 We need good ways to debug Nugets. 
-Source link is one option.
-To include Source link in your Nuget: 
+Source Link is one option.
+To include Source Link in your Nuget: 
 - install the Mictosoft.SourceLink.GitHub Nuget.  (we used 1.0.0)
 - In project/Properties/Build set
  Optimize code: off    
