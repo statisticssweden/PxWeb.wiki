@@ -8,3 +8,6 @@ To include Source link in your Nuget:
 
 Commit, Build and Upload Nuget. 
 In that order because the adress to your last commit is added to your Nuget (in the nuspec file in the nupkg file)
+
+
+To consume, Check Enable Source Link support and Uncheck Enable Just My Code in Options/Debugging/General  
