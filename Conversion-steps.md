@@ -10,7 +10,7 @@
 10. Get references to the new nugets, Log4Net (latest version) and Microsoft.SourceLink.Github.
 11. Make an initial commit with all the added files.
 12. Correct any errors without breaking the comparability and document this changes in the wiki page [Conversion to netstandard fixes](Conversion-to--netstandard-fixes.md) and commit your fixes one at a time.
-13. To be able to debug the the netstandard added as nugets to the project, do the following setup i Visual Studio: Tools -> Options -> Debugging: Uncheck "Enable just my code" Check "Enable Source Link Support".   
+13. To be able to debug the the netstandard added as nugets to the project, do the following setup i Visual Studio: Tools -> Options -> Debugging: Uncheck "Enable just my code" Check "Enable Source Link Support". See https://github.com/statisticssweden/PxWeb/wiki/Conversion-use-of-Source-Link  
 14. In the netstandard branch of PxWeb replace the references to the old assemblies with the reference to your newly created and try to run it and see if it works. (Not mandatory)
 15. In properties for the project under "Package":
 - Check "Generate nuget package on build"
