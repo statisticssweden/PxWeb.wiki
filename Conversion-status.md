@@ -25,5 +25,5 @@ PCAxis.Metadata.dll | SCB |Klinton|Converted| |
 ~~PCAxis.Sql.DbConfig.dll~~ | SSB | | | Now included in the PCAxis.Sql-Nuget |
 ConfigDatamodelMenu.dll | SCB |Mossbäck|In progress| |
 PCAxis.Sql.dll | SSB | TeamDos | Converted | Working, but does not include Latvian fix yet |
-PCAxis.Search.dll | SCB | | | |
+PCAxis.Search.dll | SCB |Bragdén|In progress| |
 ~~PX.Database.dll~~ | SCB | |Removed | |
