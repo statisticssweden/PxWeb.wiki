@@ -5,6 +5,7 @@ This document includes findings from the compare test performed with the PxWebCo
 * SQ id ce19dae4-5fcd-413c-afae-917de3345db4. Format PX. Difference in the NOTE part. There is an extra # in the result generated from the netstandard api. 
 * Running the following saved query: 
 http://pxwebstandardtest.scb.intra/sq/69725 will produce the following error in the Excel serializer:
+
 2020-09-08 10:29:08,325 [63] ERROR PXWeb.Modules.PXWebHttpModule - PX-Web Application Error ---> Offending URL: http://pxwebstandardtest.scb.intra/sq/69725 -- Source: ClosedXML -- Message: Cannot set data type to Number because '238,7' is not recognized as a number.
 Parameter name: value -- Stack trace:    at ClosedXML.Excel.XLCell.set_DataType(XLDataType value)
    at PCAxis.Excel.XlsxSerializer.<>c__DisplayClass19_0.<CreateWorkbook>b__2(IXLCell c)
