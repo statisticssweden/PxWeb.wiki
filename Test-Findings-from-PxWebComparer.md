@@ -32,4 +32,4 @@ Parameter name: value
    at System.Web.HttpApplication.ExecuteStepImpl(IExecutionStep step)
    at System.Web.HttpApplication.ExecuteStep(IExecutionStep step, Boolean& completedSynchronously)
  
-
+Possible solution: Set the culture to handle commas.
