@@ -1,5 +1,3 @@
-# Version numbers for PX NuGet packages
-
 The PX components can be dowloaded as NuGet packages on https://www.nuget.org/.
 
 The PX NuGet packages uses semantic versioning. 
