@@ -1,4 +1,4 @@
-Content from a word document (PxWeb_REST_API) written by  Statistics Finland
+Content from a word document (PxWeb_REST_API.docx) written by  Statistics Finland
 ##### Statistics Finland 25 may 2021 <br> 
 ###### Miska Makkonen 
 
