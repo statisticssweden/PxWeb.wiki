@@ -1,4 +1,6 @@
-If you have done the configuration of the admin api, it is possible to trigger Rebuild the menu of a database with a http-call. 
+The purpose of this endpoint is to "push the Admin/Tools/Generate database/Generate button" with a http-call. 
+
+If you have done the configuration of the admin api, it is possible to trigger rebuild the menu of a database.  
 
 **Example request**: https://{pxweb_domain_name}/api/admin/v1/menu/{database} <br>
 **HTTP Method**: POST <br>
