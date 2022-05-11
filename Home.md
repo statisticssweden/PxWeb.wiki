@@ -13,7 +13,8 @@ Config and how to clear cache:
 https://github.com/statisticssweden/PxWeb/wiki/Admin-api-config-and-clearing-cache
 
 How to trigger rebuilding of a database:
- 
+
+https://github.com/statisticssweden/PxWeb/wiki/Admin-api-rebuilding
 
 ### Info For Developers
 
