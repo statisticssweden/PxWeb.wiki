@@ -3,6 +3,8 @@ Welcome to the PxWeb wiki!!
 
 ### Info For Developers
 
+###   Versioning
+
 This information is perhaps most useful for developers. 
 
 https://github.com/statisticssweden/PxWeb/wiki/Release-of-new-versions-of-the-nuget-packages
