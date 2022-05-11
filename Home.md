@@ -1,6 +1,12 @@
 Welcome to the PxWeb wiki!!
 
 
+https://www.scb.se/en/services/statistical-programs-for-px-files/
+
+### Info For Installers of Pxweb 
+
+
+
 ### Info For Developers
 
 ### * Versioning
