@@ -14,7 +14,7 @@ https://github.com/statisticssweden/PxWeb/wiki/Admin-api-config-and-clearing-cac
 
 How to trigger rebuilding of a database:
 
-https://github.com/statisticssweden/PxWeb/wiki/Admin-api-rebuilding
+https://github.com/statisticssweden/PxWeb/wiki/Admin-api-Rebuilding-the-menu
 
 ### Info For Developers
 
