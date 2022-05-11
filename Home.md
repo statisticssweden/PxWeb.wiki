@@ -1,11 +1,11 @@
 Welcome to the PxWeb wiki!!
 
-The Main source of information on PxWeb is https://www.scb.se/en/services/statistical-programs-for-px-files/
+The Main online source of information on PxWeb is https://www.scb.se/en/services/statistical-programs-for-px-files/
 
-### Info For Installers of Pxweb
+### Confiuration of Pxweb
 
 ### * Admin api
-
+https://github.com/statisticssweden/PxWeb/wiki/Admin-api-config
 
 
 ### Info For Developers
