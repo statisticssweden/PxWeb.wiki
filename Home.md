@@ -3,7 +3,7 @@ Welcome to the PxWeb wiki!!
 
 ### Info For Developers
 
-###   Versioning
+### * Versioning
 
 This information is perhaps most useful for developers. 
 
@@ -11,7 +11,7 @@ https://github.com/statisticssweden/PxWeb/wiki/Release-of-new-versions-of-the-nu
 
 https://github.com/statisticssweden/PxWeb/wiki/Version-numbers-and-PX-NuGet-packages
 
-### Conversion to netstandard
+### * Conversion to netstandard
 https://github.com/statisticssweden/PxWeb/wiki/Conversion-status
 
 https://github.com/statisticssweden/PxWeb/wiki/Conversion-steps
