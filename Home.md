@@ -12,7 +12,7 @@ Config and how to clear cache:
 
 https://github.com/statisticssweden/PxWeb/wiki/Admin-api-config-and-clearing-cache
 
-How to trigger indexing:
+How to trigger rebuilding of a database:
  
 
 ### Info For Developers
