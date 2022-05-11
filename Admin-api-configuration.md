@@ -1,4 +1,4 @@
-Content from a word document from Statistics Finland
+Content from a word document written by  Statistics Finland
 ##### Statistics Finland 25 may 2021 <br> 
 ###### Miska Makkonen 
 
