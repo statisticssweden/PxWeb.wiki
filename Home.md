@@ -8,7 +8,8 @@ The Main online source of information on PxWeb is https://www.scb.se/en/services
 
 
 ### * Admin api
-Config and how to clear cache
+Config and how to clear cache:
+
 https://github.com/statisticssweden/PxWeb/wiki/Admin-api-config-and-clearing-cache
 How to trigger indexing:
  
