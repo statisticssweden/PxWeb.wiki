@@ -7,9 +7,7 @@ Not so happy with uploading a static file:
 Mermaid drawing from https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/
 in a md file
 
-If you dont see a drawing below, perhaps you need a plugin
-https://stackoverflow.com/questions/53883747/how-to-make-github-pages-markdown-support-mermaid-diagram/69750803#69750803
-
+If this: 
 
 ```mermaid
   graph TD;
@@ -18,4 +16,7 @@ https://stackoverflow.com/questions/53883747/how-to-make-github-pages-markdown-s
       B-->D;
       C-->D;
 ```
+
+is text and not a drawing, perhaps you need a plugin
+https://stackoverflow.com/questions/53883747/how-to-make-github-pages-markdown-support-mermaid-diagram/69750803#69750803
 
