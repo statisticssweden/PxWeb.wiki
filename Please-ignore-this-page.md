@@ -17,6 +17,6 @@ If this:
       C-->D;
 ```
 
-is text and not a drawing, perhaps you need a plugin from here:
+is text and not a drawing, perhaps you need a plugin from the list here:
 https://stackoverflow.com/questions/53883747/how-to-make-github-pages-markdown-support-mermaid-diagram/69750803#69750803
 
