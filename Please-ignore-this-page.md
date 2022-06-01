@@ -6,7 +6,7 @@ Not so happy with uploading a static file:
 
 Mermaid drawing from https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/
 
-, not working it seems:
+, not working inside wiki it seems:
 
 ```mermaid
   graph TD;
