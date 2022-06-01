@@ -7,3 +7,14 @@ Not so happy with uploading a static file:
 Mermaid drawing from https://github.blog/2022-02-14-include-diagrams-markdown-files-mermaid/
 in a md file
 
+https://stackoverflow.com/questions/53883747/how-to-make-github-pages-markdown-support-mermaid-diagram/69750803#69750803
+
+
+```mermaid
+  graph TD;
+      A-->B;
+      A-->C;
+      B-->D;
+      C-->D;
+```
+
